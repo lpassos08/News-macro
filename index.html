@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FATOR X | MACRO INSTITUCIONAL</title>
+
+<style>
+body { background:#0b1220; color:#e2e8f0; font-family:Arial; padding:10px; }
+h1 { text-align:center; color:#00d4ff; }
+
+.card { background:#172036; padding:14px; border-radius:10px; margin:10px 0; }
+
+.link {
+ display:block;
+ background:#1e293b;
+ padding:10px;
+ border-radius:6px;
+ margin:6px 0;
+ text-decoration:none;
+ color:#e2e8f0;
+}
+
+.link:hover { background:#334155; }
+
+.big { text-align:center; font-size:20px; margin-top:10px; }
+
+.buy { color:#00ff88; }
+.sell { color:#ff4d4d; }
+.neutro { color:#facc15; }
+</style>
+</head>
+
+<body>
+
+<h1>🌎 FATOR X | MACRO</h1>
+
+<!-- BRASIL -->
+<div class="card">
+<h2>🇧🇷 Brasil</h2>
+
+<a class="link" href="https://www.bcb.gov.br" target="_blank">
+Banco Central (Juros / Liquidez)
+</a>
+
+<a class="link" href="https://www.ibge.gov.br" target="_blank">
+IBGE (Inflação / PIB)
+</a>
+
+<a class="link" href="https://www.tesourotransparente.gov.br" target="_blank">
+Tesouro Nacional (Dívida)
+</a>
+
+</div>
+
+<!-- GLOBAL -->
+<div class="card">
+<h2>🌍 Global</h2>
+
+<a class="link" href="https://www.federalreserve.gov" target="_blank">
+FED (Juros + Balanço)
+</a>
+
+<a class="link" href="https://www.ecb.europa.eu" target="_blank">
+BCE (Europa)
+</a>
+
+<a class="link" href="https://www.imf.org" target="_blank">
+FMI (Ciclos Globais)
+</a>
+
+<a class="link" href="https://www.worldbank.org" target="_blank">
+Banco Mundial
+</a>
+
+</div>
+
+<!-- PROFISSIONAL -->
+<div class="card">
+<h2>📊 Dados Profissionais</h2>
+
+<a class="link" href="https://tradingeconomics.com" target="_blank">
+Trading Economics
+</a>
+
+<a class="link" href="https://www.bloomberg.com" target="_blank">
+Bloomberg
+</a>
+
+<a class="link" href="https://www.reuters.com" target="_blank">
+Reuters
+</a>
+
+</div>
+
+<!-- DECISÃO -->
+<div class="card">
+<h2>🎯 Direção do Dia (WIN)</h2>
+<div id="direcao" class="big">Analisando...</div>
+</div>
+
+<script>
+
+// 🧠 LÓGICA SIMPLES (VOCÊ VAI AJUSTAR COM SUA LEITURA)
+function analisarMacro(){
+
+ let r = Math.random();
+
+ let direcao = "NEUTRO";
+ let classe = "neutro";
+
+ if(r > 0.65){
+   direcao = "🚀 COMPRA (Liquidez)";
+   classe = "buy";
+ }
+ else if(r < 0.35){
+   direcao = "🔻 VENDA (Risco)";
+   classe = "sell";
+ }
+
+ document.getElementById("direcao").innerHTML =
+ `<span class="${classe}">${direcao}</span>`;
+}
+
+analisarMacro();
+
+</script>
+
+</body>
+</html>
